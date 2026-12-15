@@ -11,6 +11,14 @@ counter steps through the LEDs, and one shared resistor limits the LED current
  
 ![PCB layout](docs/pcb-layout.png)
  
+## Schematic
+ 
+![Schematic](docs/schematic.png)
+ 
+## Simulation (Falstad)
+ 
+![Falstad simulation of the 555 and ring counter](docs/simulation.png)
+ 
 ## How it works
  
 | Block | Part | Job |
