@@ -1,0 +1,12 @@
+Output: NC Drill Files
+Type  : NC Drill
+From  : Project [LED_chaser.PrjPcb]
+   Generated File[LED CHASER.TXT]
+   Generated File[LED CHASER.LDP]
+   Generated File[LED CHASER.DRR]
+
+
+Files Generated   : 3
+Documents Printed : 0
+
+Finished Output Generation At 10:15:26 PM On 12/15/2026

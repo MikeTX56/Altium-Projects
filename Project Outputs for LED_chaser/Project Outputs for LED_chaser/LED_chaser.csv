@@ -1,0 +1,10 @@
+Name,Description,Designator,Footprint,LibRef,Quantity
+
+"RCER71E226MWM1H03A","CAP CER 22UF 25V X7R RADIAL","C1, C2","FP-RCEWM1-MFG","CMP-06035-003622-1","2"
+"M20-9990246","CONN HEADER VERT 2POS 2.54MM","J1","FP-M20-9990246-MFG","CMP-15831-000009-1","1"
+"151051BS04000","Single Color LED, Blue, Diffused, T-1 3/4, 4.9mm","LED1, LED2, LED3, LED4, LED5, LED6, LED7, LED8, LED9, LED10","WL-TMRC_D5.9H8.7","CMP-1488-00009-3","10"
+"MFR-25FBF52-1M","Axial Resistor, 1 MOhm, +/- 1%, 250 mW, -55 to 155 degC, 2-Pin THD, RoHS, Bulk","R1, R?","RESA60-630X240","CMP-1659-00070-1","2"
+"3313J-1-503E","3 mm Trimpot(R) Trimming Potentiometer, 50 KOhm, +/- 20%, 0.125 W, -55 to 125 degC, 3-Pin SMD, RoHS, Tape and Reel","R2","BOUR-3313J-1_V","CMP-2000-05588-1","1"
+"OD103JE","Little Demon(R) Carbon Composition Molded OD Series, 250 V, 10 KOhm, +/-5%, -70 to 130 degC, 2-Pin THD, RoHS, Bulk","R4","OMTE-RES7X2.5-2","CMP-2000-06865-1","1"
+"NE555P","Precision Timer, 4.5 to 16 V, 0 to 70 degC, 8-Pin DIP, Pb-Free, Tube","U1","P0008A","CMP-2000-04954-1","1"
+"CD74HC4017M96","High Speed CMOS Logic Decade Counter/Divider with 10 Decoded Outputs, D0016A, LARGE T&R","U2","D0016A_N","CMP-1623-00116-2","1"
