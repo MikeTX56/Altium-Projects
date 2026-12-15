@@ -1,0 +1,21 @@
+# Altium Designer generated / local-only files
+# (names are the common ones; check `git status` before your first commit)
+History/
+__Previews/
+Project Logs for */
+Project Outputs for */
+*.PrjPcbStructure
+*.SchDocPreview
+*.PcbDocPreview
+*.Cam
+*.~*
+*.bak
+*.tmp
+*.log
+
+# OS / editor
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
